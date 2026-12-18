@@ -12,7 +12,7 @@
 
 1. **Brand Name Collision + Missing Entity Signals:** "Avenor" competes with unrelated companies globally. Your site had no `WebSite` schema (which tells Google your official site name is **Avenor**), no `Person` schema for **Sahid Akhtar**, and no `alternateName` / `knowsAbout` / `areaServed` entity graph.
 2. **Broken `og:image` Across Main Pages:** `index.html`, `google-ads.html`, `meta-ads.html`, and `automation.html` pointed to `https://avenor.site/assets/og-image.png`, which did not exist (404). **Fixed:** Generated a 1200×630 `assets/og-image.png`.
-3. **Broken & Stale `sitemap.xml`:** `/blog/small-business-web-design-2026` was missing `.html`, `<lastmod>` was stale (`2026-10-16`), and internal scratchpad `logos.html` was in the sitemap. **Fixed:** Updated `sitemap.xml` with exact live URLs and `2026-12-18` dates.
+3. **Broken & Stale `sitemap.xml` + Cloudflare `.html` 308 Redirects:** `/blog/small-business-web-design-2026` was missing `.html` while other URLs had `.html`, `<lastmod>` was stale (`2026-10-16`), and Cloudflare Pages automatically `308` redirects `.html` URLs to extensionless paths (`/performance`, `/contact`, etc.). **Fixed:** Standardized `sitemap.xml`, `canonical`, `hreflang`, `og:url`, and JSON-LD URLs to the exact extensionless `200 OK` URLs and updated `<lastmod>` to `2026-12-18`.
 4. **Local India Geo-Schema Suppressing Europe & Global Reach:** `google-ads.html`, `meta-ads.html`, and `automation.html` hardcoded `ProfessionalService` with `addressLocality: Kolkata, addressCountry: IN`, telling Google the agency was strictly local to Kolkata. **Fixed:** Replaced with global `Organization` + `areaServed` covering **Europe (UK, Ireland, Germany, Netherlands, France, Spain)** and **Worldwide**.
 5. **Missing Canonical, OG & Schema on Key Pages:** `performance.html`, `contact.html`, `blog/index.html`, and both blog articles had zero canonicals, zero Open Graph tags, and zero structured data. **Fixed:** Added canonicals, `hreflang="en"` / `x-default`, OG/Twitter tags, and `CollectionPage`, `ContactPage`, `BlogPosting`, and `BreadcrumbList` schemas.
 6. **Uncaught JavaScript Error on Homepage:** `index.html` called `form.addEventListener(...)` on `#leadForm` even after the form was moved to `contact.html`, causing a JS error on load. **Fixed:** Guarded with `if (form)`.
@@ -43,9 +43,9 @@
 # WEEK 1: Indexing, Search Console & Brand Entity Lock-In (Days 1–7)
 
 ## Day 1 — Deploy SEO Fixes & Force Google Indexing
-**Status:** `TODO` | **Date Completed:** `____-__-__`
-- [ ] Commit and push all updated files (`index.html`, `sitemap.xml`, `robots.txt`, `assets/og-image.png`, service pages, blog pages) to GitHub (`git push origin main`).
-- [ ] Verify live in browser (Incognito):
+**Status:** `IN PROGRESS` (Code deployed live; GSC submission remaining) | **Date Completed:** `2026-12-18 (partial)`
+- [x] Commit and push all updated files (`index.html`, `sitemap.xml`, `robots.txt`, `assets/og-image.png`, service pages, blog pages) to GitHub (`git push origin main`).
+- [x] Verify live in browser / HTTP (`200 OK`):
   - `https://avenor.site/`
   - `https://avenor.site/sitemap.xml`
   - `https://avenor.site/robots.txt`
@@ -54,14 +54,14 @@
 - [ ] Submit `https://avenor.site/sitemap.xml` under **Sitemaps** in GSC.
 - [ ] Use **URL Inspection → Test Live URL → Request Indexing** on:
   - `https://avenor.site/`
-  - `https://avenor.site/performance.html`
-  - `https://avenor.site/contact.html`
+  - `https://avenor.site/performance`
+  - `https://avenor.site/contact`
   - `https://avenor.site/blog/`
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Done today:
-> - Proof / Links:
-> - Do later:
+> - Done today: Committed & pushed SEO overhaul to `main`, verified live Cloudflare Pages deployment (`200 OK` on `/`, `/sitemap.xml`, `/robots.txt`, `/assets/og-image.png`), discovered Cloudflare Pages `308` redirects `.html` -> extensionless URLs, and fixed `sitemap.xml` + all `canonical`/`og:url`/JSON-LD URLs to extensionless `200 OK` paths.
+> - Proof / Links: `https://avenor.site/`, `https://avenor.site/sitemap.xml`, `https://avenor.site/assets/og-image.png`
+> - Do later: Log into Google Search Console, submit `sitemap.xml`, and click Request Indexing on `/`, `/performance`, `/contact`, and `/blog/`.
 
 ---
 
