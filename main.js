@@ -209,4 +209,15 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // ===== TRACK WHATSAPP CONVERSION CLICKS =====
+    document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+        link.addEventListener('click', () => {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'whatsapp_click',
+                link_url: link.href
+            });
+        });
+    });
+
 });

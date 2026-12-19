@@ -66,18 +66,18 @@
 ---
 
 ## Day 2 — Bing Webmaster Tools, DuckDuckGo, Ecosia & Analytics Setup
-**Status:** `IN PROGRESS` (IndexNow + `site:avenor.site` & competitor audit done; Bing Webmaster import & GA4 ID remaining) | **Date Completed:** `2026-12-19 (partial)`
+**Status:** `IN PROGRESS` (IndexNow + `GTM-KC4NNT67` Analytics + SERP baseline done; Bing Webmaster import remaining) | **Date Completed:** `2026-12-19 (partial)`
 - [ ] Open **Bing Webmaster Tools** (`https://www.bing.com/webmasters`) → Sign in and **Import from Google Search Console** (this also feeds DuckDuckGo, Yahoo, Ecosia, and Copilot Search across Europe!).
 - [x] Deploy **IndexNow** key (`e8f4a9c2d1b74056a3c8e9d2f1a4b6c7.txt`) and ping `api.indexnow.org` for all 9 URLs (instantly notifies Bing, DuckDuckGo, Ecosia, Seznam & Yandex).
 - [ ] Submit `https://avenor.site/sitemap.xml` in Bing Webmaster Tools (after GSC import).
-- [ ] Verify **Google Analytics 4 (GA4)** is installed across all public HTML pages — **Audit result: 0/9 pages currently have GA4 (`gtag.js`) installed!** Create a GA4 property at `https://analytics.google.com/` and paste your `G-XXXXXXXXXX` Measurement ID to install it across all 9 pages.
+- [x] Install **Google Tag / Tag Manager (`GTM-KC4NNT67`)** across all 9 public HTML pages + WhatsApp click event tracking in `main.js`.
 - [x] Run search `site:avenor.site` and competitor brand check (`"Avenor web design"`) and record baseline below.
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
 > - Indexed pages on `site:avenor.site`: 7+ URLs already indexed on Google (including updated UK/Ireland/Europe copy!).
 > - Brand competitors currently ranking for `"Avenor web design"` / `"Avenor agency"`: `avenor.studio`, `agencyavenor.com`, `avenor.com.tr`, `avenorr.com`, plus Webflow & Framer "Avenor" templates.
-> - Done today: Audited GA4 (none installed yet), ran `site:avenor.site` & `"Avenor web design"` SERP baseline, created & deployed IndexNow key file (`https://avenor.site/e8f4a9c2d1b74056a3c8e9d2f1a4b6c7.txt`), and submitted all 9 URLs to `api.indexnow.org`.
-> - Do later: Log into Bing Webmaster Tools (`Import from GSC`), and create a GA4 Measurement ID (`G-XXXXXXXXXX`) so we can add tracking across all 9 public pages.
+> - Done today: Installed `GTM-KC4NNT67` across all 9 public pages + WhatsApp click `dataLayer` tracking, ran `site:avenor.site` & `"Avenor web design"` SERP baseline, created & deployed IndexNow key file (`https://avenor.site/e8f4a9c2d1b74056a3c8e9d2f1a4b6c7.txt`), and submitted all 9 URLs to `api.indexnow.org`.
+> - Do later: Log into Bing Webmaster Tools (`Import from GSC`) and confirm GA4 tag is firing inside `GTM-KC4NNT67` in Google Tag Manager (`tagmanager.google.com`).
 
 ---
 
