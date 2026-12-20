@@ -87,16 +87,16 @@
 - [x] Run brand entity audit: `"avenorsite"` currently has 0 indexed results on LinkedIn/Instagram/Facebook, and `"Sahid Akhtar" "Avenor"` has 0 public Google association yet.
 - [x] Add `sameAs` (`https://github.com/akhtarsahid7595-create`) to `Person` schema for Sahid Akhtar + visible `rel="me"` GitHub & `hello@avenor.site` links in `index.html` and `contact.html`.
 - [ ] Verify or create these exact handles, make them public, and link back to `https://avenor.site/`:
-  - [ ] LinkedIn Company Page: `https://www.linkedin.com/company/avenorsite` (currently returns HTTP error/unindexed — create or confirm exact slug!)
-  - [ ] Instagram: `https://www.instagram.com/avenorsite` (confirm it is public and links to `https://avenor.site/`)
-  - [ ] Facebook Page: `https://www.facebook.com/avenorsite` (confirm it is public and links to `https://avenor.site/`)
+  - [ ] LinkedIn Company Page: `https://www.linkedin.com/company/avenorsite` (creating now — confirm final slug once created!)
+  - [x] Instagram: `https://www.instagram.com/theavenorsite/` (synced to `sameAs` + footer `rel="me"`)
+  - [x] Facebook Page: `https://www.facebook.com/profile.php?id=61597647788710` (synced to `sameAs` + footer `rel="me"`)
 - [ ] Update your personal LinkedIn (`Sahid Akhtar`) headline & Experience to: **Founder & Web Developer at Avenor (`avenor.site`) — High-Converting Websites & SEO for Europe & Worldwide**.
 - [ ] Use the exact same bio across all profiles: *"Avenor builds high-converting websites, technical SEO, and growth systems for businesses across Europe and worldwide."*
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Active social URLs confirmed: `https://github.com/akhtarsahid7595-create` (`200 OK`). LinkedIn/IG/FB `avenorsite` had 0 indexed search results (`linkedin.com/company/avenorsite` failed HTTP check).
-> - Done today: Audited social entity footprint, added founder `sameAs` + `rel="me"` GitHub & `hello@avenor.site` links, and updated `contact.html` from local-only to Europe & Worldwide copy.
-> - Do later: Create/update LinkedIn Company Page, personal LinkedIn, Instagram, and Facebook with the exact unified bio and paste their live URLs here so I can sync `sameAs` and add visible footer links.
+> - Active social URLs confirmed: `https://github.com/akhtarsahid7595-create`, `https://www.instagram.com/theavenorsite/`, `https://www.facebook.com/profile.php?id=61597647788710`.
+> - Done today: Audited social entity footprint, added founder `sameAs` + `rel="me"` GitHub, Instagram, Facebook & `hello@avenor.site` links, updated `contact.html` to Europe & Worldwide copy, and synced real IG/FB URLs across schema.
+> - Do later: Finish LinkedIn Company Page (`avenorsite` or `theavenorsite`), set Facebook custom username (`@theavenorsite`) if eligible so the URL is clean instead of `profile.php?id=...`, and paste final LinkedIn URL here.
 
 ---
 
