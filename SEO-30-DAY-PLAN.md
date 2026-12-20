@@ -94,8 +94,8 @@
 - [x] Use the exact same bio across all profiles: *"Avenor builds high-converting websites, technical SEO, and growth systems for businesses across Europe and worldwide."*
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Active social URLs confirmed: `https://www.linkedin.com/company/avenorsite`, `https://www.instagram.com/theavenorsite/`, `https://www.facebook.com/profile.php?id=61597647788710`, `https://github.com/akhtarsahid7595-create`.
-> - Done today: Created Avenor LinkedIn Company Page (`/company/avenorsite`), synced LinkedIn + IG + FB + GitHub across JSON-LD `sameAs` and visible `rel="me noopener"` footer links on `index.html`.
+> - Active social URLs confirmed: `https://www.linkedin.com/company/avenorsite`, `https://www.instagram.com/theavenorsite/`, `https://www.facebook.com/profile.php?id=61597647788710`.
+> - Done today: Created Avenor LinkedIn Company Page (`/company/avenorsite`), synced LinkedIn + IG + FB across JSON-LD `sameAs` and visible `rel="me noopener"` footer links on `index.html` (removed GitHub link from public site per preference).
 > - Do later: Link your personal LinkedIn (`Sahid Akhtar`) Experience to the new `Avenor` company page (`avenorsite`) and claim `@theavenorsite` username on Facebook when eligible. Ready for Day 4!
 
 ---
