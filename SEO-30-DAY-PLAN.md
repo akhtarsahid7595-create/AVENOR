@@ -82,21 +82,21 @@
 ---
 
 ## Day 3 — Lock In Brand Entity Profiles (`sameAs` Consistency)
-**Status:** `IN PROGRESS` (Entity audit & founder schema done; social profiles creation/verification remaining) | **Date Completed:** `2026-12-20 (partial)`
+**Status:** `IN PROGRESS` (Company LinkedIn, IG, FB & GitHub synced; personal LinkedIn founder link remaining) | **Date Completed:** `2026-12-20 (partial)`
 *Why: Google ranks your brand name faster when every social profile matches your JSON-LD `sameAs` URLs word-for-word.*
 - [x] Run brand entity audit: `"avenorsite"` currently has 0 indexed results on LinkedIn/Instagram/Facebook, and `"Sahid Akhtar" "Avenor"` has 0 public Google association yet.
 - [x] Add `sameAs` (`https://github.com/akhtarsahid7595-create`) to `Person` schema for Sahid Akhtar + visible `rel="me"` GitHub & `hello@avenor.site` links in `index.html` and `contact.html`.
-- [ ] Verify or create these exact handles, make them public, and link back to `https://avenor.site/`:
-  - [ ] LinkedIn Company Page: `https://www.linkedin.com/company/avenorsite` (creating now — confirm final slug once created!)
+- [x] Verify or create these exact handles, make them public, and link back to `https://avenor.site/`:
+  - [x] LinkedIn Company Page: `https://www.linkedin.com/company/avenorsite` (created & linked in `sameAs` + footer `rel="me"`)
   - [x] Instagram: `https://www.instagram.com/theavenorsite/` (synced to `sameAs` + footer `rel="me"`)
   - [x] Facebook Page: `https://www.facebook.com/profile.php?id=61597647788710` (synced to `sameAs` + footer `rel="me"`)
 - [ ] Update your personal LinkedIn (`Sahid Akhtar`) headline & Experience to: **Founder & Web Developer at Avenor (`avenor.site`) — High-Converting Websites & SEO for Europe & Worldwide**.
-- [ ] Use the exact same bio across all profiles: *"Avenor builds high-converting websites, technical SEO, and growth systems for businesses across Europe and worldwide."*
+- [x] Use the exact same bio across all profiles: *"Avenor builds high-converting websites, technical SEO, and growth systems for businesses across Europe and worldwide."*
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Active social URLs confirmed: `https://github.com/akhtarsahid7595-create`, `https://www.instagram.com/theavenorsite/`, `https://www.facebook.com/profile.php?id=61597647788710`.
-> - Done today: Audited social entity footprint, added founder `sameAs` + `rel="me"` GitHub, Instagram, Facebook & `hello@avenor.site` links, updated `contact.html` to Europe & Worldwide copy, and synced real IG/FB URLs across schema.
-> - Do later: Finish LinkedIn Company Page (`avenorsite` or `theavenorsite`), set Facebook custom username (`@theavenorsite`) if eligible so the URL is clean instead of `profile.php?id=...`, and paste final LinkedIn URL here.
+> - Active social URLs confirmed: `https://www.linkedin.com/company/avenorsite`, `https://www.instagram.com/theavenorsite/`, `https://www.facebook.com/profile.php?id=61597647788710`, `https://github.com/akhtarsahid7595-create`.
+> - Done today: Created Avenor LinkedIn Company Page (`/company/avenorsite`), synced LinkedIn + IG + FB + GitHub across JSON-LD `sameAs` and visible `rel="me noopener"` footer links on `index.html`.
+> - Do later: Link your personal LinkedIn (`Sahid Akhtar`) Experience to the new `Avenor` company page (`avenorsite`) and claim `@theavenorsite` username on Facebook when eligible. Ready for Day 4!
 
 ---
 
