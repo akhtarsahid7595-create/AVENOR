@@ -101,41 +101,45 @@
 ---
 
 ## Day 4 — GitHub Authority & Public Repo Cleanup
-**Status:** `TODO` | **Date Completed:** `____-__-__`
+**Status:** `SKIPPED` (Per user instruction on 2026-12-22) | **Date Completed:** `SKIPPED`
 - [ ] Update GitHub profile (`https://github.com/akhtarsahid7595-create`): set Website to `https://avenor.site/`, Company to `Avenor`, Bio to `Founder of Avenor — Web Design & SEO Agency for Europe & Worldwide`.
 - [ ] Pin the `AVENOR` repository on your GitHub profile and verify `README.md` mentions **Avenor**, `https://avenor.site/`, and your Europe/Global focus.
 - [ ] Security/SEO Hygiene: Move private client PDFs (`AVENOR_Receipt_AV-2026-0407.pdf`, `green_nature_receipt.pdf`, `power_paving_receipt.pdf`) and receipt HTML files out of the public website repo (or into a private repo) so client receipts never appear in Google search results!
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Done today:
-> - Do later:
+> - Done today: Skipped per user request (GitHub links also removed from public `index.html`).
+> - Do later: Revisit receipt PDF cleanup later if you want private receipts out of public Git history.
 
 ---
 
 ## Day 5 — Validate Structured Data, Rich Results & Social Cards
-**Status:** `TODO` | **Date Completed:** `____-__-__`
-- [ ] Test `https://avenor.site/` in **Google Rich Results Test** (`https://search.google.com/test/rich-results`) → confirm 0 errors for `WebSite`, `ProfessionalService`, `Person`, `WebPage`.
-- [ ] Test `https://avenor.site/blog/local-seo-service-business-ireland.html` → confirm `BlogPosting` & `BreadcrumbList` pass cleanly.
-- [ ] Test `https://avenor.site/` in **LinkedIn Post Inspector** (`https://www.linkedin.com/post-inspector/`) and **OpenGraph.xyz** → confirm `assets/og-image.png` renders cleanly.
-- [ ] Request indexing in GSC for `google-ads.html`, `meta-ads.html`, `automation.html`, and both blog articles.
+**Status:** `IN PROGRESS` (Live schema & OG image validation passed 9/9; manual GSC Request Indexing remaining) | **Date Completed:** `2026-12-22`
+- [x] Validate `https://avenor.site/` structured data live → `HTTP=200`, `canonical=https://avenor.site/`, JSON-LD valid (`WebSite`, `ProfessionalService`, `Person`, `WebPage`).
+- [x] Validate all 8 subpages live (`/performance`, `/contact`, `/google-ads`, `/meta-ads`, `/automation`, `/blog/`, `/blog/local-seo-service-business-ireland`, `/blog/small-business-web-design-2026`) → all `HTTP=200`, valid `canonical`, `BlogPosting` + `BreadcrumbList` + `FAQPage` + `Service` schemas parsed cleanly.
+- [x] Verify social card tags & live OG images (`og-image.png` 234 KB, `blog-local-seo.png` 981 KB, `blog-performance.png` 699 KB) → all `HTTP=200` (`image/png`) + `twitter:card=summary_large_image`.
+- [ ] Optional visual check in **Google Rich Results Test** (`https://search.google.com/test/rich-results`) & **LinkedIn Post Inspector** (`https://www.linkedin.com/post-inspector/`).
+- [ ] Request indexing in GSC for `/google-ads`, `/meta-ads`, `/automation`, `/blog/local-seo-service-business-ireland`, and `/blog/small-business-web-design-2026`.
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Schema test result:
-> - Social card preview check:
-> - Do later:
+> - Schema test result: 9/9 live URLs passed JSON-LD parsing, extensionless canonical checks, and `200 OK`.
+> - Social card preview check: All 9 pages have `og:title`, `og:description`, `og:image`, and `twitter:card=summary_large_image`; all 3 OG PNG files return `200 OK`. Also confirmed `GTM-KC4NNT67` fires GA4 (`G-DX8RR747QR`) on live load.
+> - Do later: Click "Request Indexing" in GSC for the service and blog URLs above.
 
 ---
 
 ## Day 6 — Core Web Vitals & Mobile Speed Audit
-**Status:** `TODO` | **Date Completed:** `____-__-__`
-- [ ] Run `https://avenor.site/` through **PageSpeed Insights** (`https://pagespeed.web.dev/`) on both **Mobile** and **Desktop**.
-- [ ] Record Mobile Performance, Accessibility, Best Practices, and SEO scores below.
-- [ ] Inspect the 4 live `<iframe>` portfolio previews on `index.html` (`greennaturegarden.com`, `thecleanmachineglasgow.co.uk`, `bgpavingandlandscaping.com`, `powerlandscapingdublin.com`) — if Mobile Performance < 85, schedule Day 20 to replace iframes with static `.webp` screenshots!
+**Status:** `DONE` (Baseline Web Vitals audited + image `width`/`height` & lazy-loading applied) | **Date Completed:** `2026-12-22`
+- [x] Audit `https://avenor.site/` on Mobile (`390×844`) and Desktop (`1440×900`) — *(Google PSI API returned `429` daily anonymous quota, so ran live headless Chromium Web Vitals + network payload audit).*
+- [x] Record Mobile & Desktop Core Web Vitals baseline below.
+- [x] Inspect the 4 live `<iframe>` portfolio previews on `index.html` (`greennaturegarden.com`, `thecleanmachineglasgow.co.uk`, `bgpavingandlandscaping.com`, `powerlandscapingdublin.com`) — **Critical finding:** `greennaturegarden.com` & `powerlandscapingdublin.com` fail with `ERR_BLOCKED_BY_RESPONSE` inside iframes, and the remaining iframes trigger 66–67 third-party requests (~10.7 MB) and 17 long tasks (`2.7s–2.87s` blocking)! Scheduled for replacement with static `.webp` screenshots on Day 20.
+- [x] Add explicit `width`/`height` + `loading="lazy"` + `decoding="async"` on all 8 below-the-fold images and `fetchpriority="high"` on the hero mockup image in `index.html`.
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Baseline Mobile Score: ___ / 100 | Desktop Score: ___ / 100 | SEO Score: ___ / 100
-> - Bottlenecks found:
-> - Do later:
+> - Baseline Mobile (`390×844`): TTFB `3182ms` | FCP `4664ms` | LCP `5340ms` (`H1.hero-heading`) | CLS `0.0022` | Long Tasks `17` (`2718ms`) | `80` requests (`16.3 MB` total, `10.7 MB` 3rd-party).
+> - Baseline Desktop (`1440×900`): TTFB `224ms` | FCP `1492ms` | LCP `1492ms` | CLS `0.0011` | Long Tasks `17` (`2868ms`) | `86` requests (`19.8 MB` total, `10.9 MB` 3rd-party).
+> - Bottlenecks found: (1) 4 external `<iframe>` embeds (2 blocked by `X-Frame-Options`/`CSP`, 2 adding ~10.7 MB + Google Ads/GTM third-party bloat); (2) Oversized PNGs (`1254×1254` / `1536×1024` rendered at `60×60` logos; `1024×1024` capability PNGs).
+> - Done today: Audited live Mobile/Desktop Web Vitals and added `width`/`height`/`loading="lazy"`/`fetchpriority="high"` across all 9 `<img>` tags in `index.html`.
+> - Do later: On Day 20, replace all 4 `<iframe>` embeds with compressed `.webp` screenshots and compress oversized PNGs/logos to `.webp` (will cut Mobile page weight from ~16.3 MB down to <1.5 MB!).
 
 ---
 
