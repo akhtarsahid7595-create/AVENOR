@@ -1167,6 +1167,15 @@ h1, h2, h3 {
   transition: transform 0.8s var(--ease);
 }
 
+img.portfolio-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  object-position: top center;
+}
+
 /* Live website hero previews in portfolio cards */
 .live-preview-wrap { background: #11131a; }
 .portfolio-grid .portfolio-card:not(.new-portfolio) { display: none; }
