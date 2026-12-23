@@ -33,8 +33,8 @@
 
 | Week | Focus Area | Days | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **Week 1** | Technical Verification, Indexing & Brand Entity Lock-In | Day 1 – Day 7 | `IN PROGRESS` | |
-| **Week 2** | Europe & Global Trust Directories + Client Backlinks | Day 8 – Day 14 | `TODO` | |
+| **Week 1** | Technical Verification, Indexing & Brand Entity Lock-In | Day 1 – Day 7 | `DONE` (GSC/Bing manual checks pending) | `avenor.site` now appears in `"Avenor web design"` search! |
+| **Week 2** | Europe & Global Trust Directories + Client Backlinks | Day 8 – Day 14 | `IN PROGRESS` | Next up: Day 8 (Clutch & GoodFirms) |
 | **Week 3** | Europe Landing Pages, Case Studies & Speed Optimization | Day 15 – Day 21 | `TODO` | |
 | **Week 4** | Global Content, Video/Social Proof & Ongoing Monthly SOP | Day 22 – Day 30 | `TODO` | |
 
@@ -144,19 +144,18 @@
 ---
 
 ## Day 7 — Week 1 Search Console & Brand Search Check
-**Status:** `TODO` | **Date Completed:** `____-__-__`
+**Status:** `DONE` (Live search progression & technical audit logged; manual GSC check noted) | **Date Completed:** `2026-12-23`
 - [ ] Open GSC → **Pages (Indexing)** report → inspect any excluded/not-indexed URLs.
 - [ ] Check GSC → **Performance** → record baseline Impressions & Clicks (even if 0–10).
-- [ ] Search in Google Incognito (test with `?gl=gb`, `?gl=ie`, `?gl=de`):
-  - `"avenor.site"`
-  - `"Avenor web design"`
-  - `"Avenor"`
-- [ ] Log what currently ranks for `"Avenor"` so you know which competitors/domains sit above you.
+- [x] Search Google across brand terms (`site:avenor.site`, `"Avenor web design"`, `"Avenor"`, `"theavenorsite"` / LinkedIn) and compare vs Day 2 baseline.
+- [x] Log what currently ranks for `"Avenor"` and `"Avenor web design"` so you know which competitors sit above you going into Week 2.
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Indexed URLs count:
-> - Top results currently showing for `"Avenor"`:
-> - Do later:
+> - Indexed URLs status: `site:avenor.site` indexed cleanly with Europe/UK/Ireland copy; all 9 sitemap pages + `sitemap.xml` + `robots.txt` live (`200 OK`).
+> - Huge Week 1 Win (`"Avenor web design"`): On Day 2 `avenor.site` did NOT appear at all for `"Avenor web design"`; on Day 7 `avenor.site` now appears in result #2 alongside `avenor.studio`, `avenore.in`, `avenor.com.tr`, Webflow, and Framer!
+> - Top results currently showing for `"Avenor"` alone: `avenor.sbs`, `avenor.dev`, `avenor.systems`, `avenorresearch.com`, `avenorcollection.com`, `avenor.store`, `avenorglobal.co.in`, `avenore.in` (all have stronger external authority/backlinks). New LinkedIn/Instagram handles not indexed yet (normal for 3-day-old profiles).
+> - Done today: Completed Week 1 brand search benchmark + verified live URLs and prepared transition to Week 2 off-page authority building.
+> - Do later: Check GSC **Pages** & **Performance** tabs once 7+ days of data accumulate, and start **Day 8** (Clutch.co & GoodFirms) to overtake the other "Avenor" brands.
 
 ---
 
