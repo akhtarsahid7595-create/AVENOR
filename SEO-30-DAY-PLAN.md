@@ -138,8 +138,8 @@
 > - Baseline Mobile (`390×844`): TTFB `3182ms` | FCP `4664ms` | LCP `5340ms` (`H1.hero-heading`) | CLS `0.0022` | Long Tasks `17` (`2718ms`) | `80` requests (`16.3 MB` total, `10.7 MB` 3rd-party).
 > - Baseline Desktop (`1440×900`): TTFB `224ms` | FCP `1492ms` | LCP `1492ms` | CLS `0.0011` | Long Tasks `17` (`2868ms`) | `86` requests (`19.8 MB` total, `10.9 MB` 3rd-party).
 > - Bottlenecks found: (1) 4 external `<iframe>` embeds (2 blocked by `X-Frame-Options`/`CSP`, 2 adding ~10.7 MB + Google Ads/GTM third-party bloat); (2) Oversized PNGs (`1254×1254` / `1536×1024` rendered at `60×60` logos; `1024×1024` capability PNGs).
-> - Done today: Audited live Mobile/Desktop Web Vitals and added `width`/`height`/`loading="lazy"`/`fetchpriority="high"` across all 9 `<img>` tags in `index.html`.
-> - Do later: On Day 20, replace all 4 `<iframe>` embeds with compressed `.webp` screenshots and compress oversized PNGs/logos to `.webp` (will cut Mobile page weight from ~16.3 MB down to <1.5 MB!).
+> - Done today: Audited live Mobile/Desktop Web Vitals and added `width`/`height`/`loading="lazy"`/`fetchpriority="high"` across all 9 `<img>` tags in `index.html`. *(Follow-up on 2026-12-23: Replaced the 2 blocked `ERR_BLOCKED_BY_RESPONSE` iframes — `greennaturegarden.com` and `powerlandscapingdublin.com` — with crisp `1280×800` local JPEG previews so both cards render reliably!)*
+> - Do later: On Day 20, replace the remaining 2 heavy `<iframe>` embeds (`thecleanmachineglasgow.co.uk` and `bgpavingandlandscaping.com`) with `.webp` screenshots and compress oversized PNGs/logos to `.webp`.
 
 ---
 
