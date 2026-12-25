@@ -164,17 +164,23 @@
 *Why Week 2 matters most: When a client searches "Avenor", Google shows the entity with the strongest external trust cluster (Clutch, Crunchbase, Trustpilot, Sortlist, LinkedIn, Behance, and real client website backlinks).*
 
 ## Day 8 — Clutch.co & GoodFirms Agency Profiles
-**Status:** `TODO` | **Date Completed:** `____-__-__`
-- [ ] Create agency profile on **Clutch.co** (`https://clutch.co/`) as **Avenor** (`https://avenor.site/`).
-  - Categories: Web Design, Web Development, Search Engine Optimization (SEO), Pay Per Click.
-  - Target markets: Europe (UK, Ireland, Germany, Netherlands) & Worldwide.
-- [ ] Create agency profile on **GoodFirms** (`https://www.goodfirms.co/`) linking to `https://avenor.site/`.
-- [ ] Upload 2–3 portfolio case studies (Green Nature Garden, Power Landscaping Dublin, BG Paving & Landscaping).
+**Status:** `IN PROGRESS` (Competitor audit & ready-to-paste profile pack prepared; account signup & email verification remaining) | **Date Completed:** `2026-12-25 (partial)`
+- [x] Audit existing directory competition: `clutch.co/profile/avenor-research` (Avenor Research) currently ranks via Clutch, while **GoodFirms has zero "Avenor" listings** — wide open for `avenor.site`!
+- [ ] Create agency profile on **Clutch.co** (`https://clutch.co/` → **Get Listed** / `https://account.clutch.co/`) as **Avenor** (`https://avenor.site/`):
+  - Sign up using your `@avenor.site` email (`hello@avenor.site`) + connect LinkedIn (`https://www.linkedin.com/company/avenorsite`) for faster moderator approval.
+  - Service Focus (must total 100%): `Web Design 40%`, `Web Development 25%`, `Search Engine Optimization 25%`, `Pay Per Click (Google/Meta Ads) 10%`.
+  - Target markets: **Europe (United Kingdom, Ireland, Germany, Netherlands, France, Spain)** & **Worldwide**.
+- [ ] Create agency profile on **GoodFirms** (`https://www.goodfirms.co/get-listed`) linking to `https://avenor.site/`.
+- [ ] Upload **3 Portfolio Case Studies** on both Clutch & GoodFirms using exact verified metrics from `/performance`:
+  1. **Green Nature Garden** (`https://greennaturegarden.com/`) — *45.2K Google impressions, 561 clicks, 9.6 avg position, 986 active users, 146 key events in 3 months.*
+  2. **Power Landscaping Dublin** (`https://powerlandscapingdublin.com/`) — *44.8K Google impressions, 340 clicks, 479 active users, 378 organic sessions in 6 months.*
+  3. **BG Paving & Landscaping / The Clean Machine Glasgow** (`https://bgpavingandlandscaping.com/` & `https://www.thecleanmachineglasgow.co.uk/`) — *Conversion-focused local service builds across Ireland & UK.*
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Clutch URL:
-> - GoodFirms URL:
-> - Do later:
+> - Audit findings: `Avenor` (`avenor.site`) is not yet on Clutch or GoodFirms. Adding both gives high-authority Page-1 brand backlinks to overtake `avenor.sbs`/`avenorresearch.com`.
+> - Clutch URL: *(paste once submitted)*
+> - GoodFirms URL: *(paste once submitted)*
+> - Do later: Once Clutch & GoodFirms approve your profiles, paste both URLs here so I can add them to your `sameAs` schema and `SEO-30-DAY-PLAN.md`, and send review verification links to 2–3 clients!
 
 ---
 
