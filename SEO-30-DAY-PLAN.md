@@ -164,21 +164,16 @@
 *Why Week 2 matters most: When a client searches "Avenor", Google shows the entity with the strongest external trust cluster (Clutch, Crunchbase, Trustpilot, Sortlist, LinkedIn, Behance, and real client website backlinks).*
 
 ## Day 8 — Clutch.co & GoodFirms Agency Profiles
-**Status:** `IN PROGRESS` (Clutch profile created & under review; Portfolio/Reviews + GoodFirms remaining) | **Date Completed:** `2026-12-25 (partial)`
-- [x] Audit existing directory competition: `clutch.co/profile/avenor-research` (Avenor Research) currently ranks via Clutch, while **GoodFirms has zero "Avenor" listings** — wide open for `avenor.site`!
-- [x] Create agency profile on **Clutch.co** (`https://clutch.co/`) as **Avenor** (`https://avenor.site/`) — *currently "Under Review" in Clutch Dashboard.*
-- [ ] Inside Clutch Dashboard: click **`Add a Portfolio >`** (Green Nature Garden, Power Landscaping Dublin, BG Paving) and **`Request a Review >`** (2–3 clients) so Clutch publishes your profile fast!
-- [ ] Create agency profile on **GoodFirms** (`https://www.goodfirms.co/get-listed`) linking to `https://avenor.site/`.
-- [ ] Upload **3 Portfolio Case Studies** on both Clutch & GoodFirms using exact verified metrics from `/performance`:
-  1. **Green Nature Garden** (`https://greennaturegarden.com/`) — *45.2K Google impressions, 561 clicks, 9.6 avg position, 986 active users, 146 key events in 3 months.*
-  2. **Power Landscaping Dublin** (`https://powerlandscapingdublin.com/`) — *44.8K Google impressions, 340 clicks, 479 active users, 378 organic sessions in 6 months.*
-  3. **BG Paving & Landscaping / The Clean Machine Glasgow** (`https://bgpavingandlandscaping.com/` & `https://www.thecleanmachineglasgow.co.uk/`) — *Conversion-focused local service builds across Ireland & UK.*
+**Status:** `SKIPPED (Partial)` (Clutch profile + Key Clients created; Clutch Projects form & GoodFirms skipped to focus on higher-ROI SEO wins) | **Date Completed:** `2026-12-25`
+- [x] Audit existing directory competition: `clutch.co/profile/avenor-research` (Avenor Research) currently ranks via Clutch, while **GoodFirms has zero "Avenor" listings**.
+- [x] Create agency profile on **Clutch.co** (`https://clutch.co/`) as **Avenor** (`https://avenor.site/`) with logo, tagline, Europe/Worldwide description, and Key Clients.
+- [~] Clutch Projects form (`Enter manually` multi-field wizard) — **Skipped per user** (too time-consuming vs. ROI).
+- [~] GoodFirms listing — **Skipped for now** (optional later).
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Audit findings: `Avenor` (`avenor.site`) is not yet on GoodFirms; Clutch account created (`Welcome, Sahid!`, under review pending portfolio/reviews).
-> - Clutch URL: *(under review — copy public profile URL once published)*
-> - GoodFirms URL: *(paste once submitted)*
-> - Do later: Once Clutch & GoodFirms approve your profiles, paste both URLs here so I can add them to your `sameAs` schema and `SEO-30-DAY-PLAN.md`, and send review verification links to 2–3 clients!
+> - Audit findings: Clutch account + Key Clients created (`Under Review`). Skipped the long Clutch Projects wizard and GoodFirms form to prioritize faster, higher-impact SEO wins (Client footer backlinks, Trustpilot/Crunchbase, and new Europe/About/Case-Study pages).
+> - Clutch URL: *(under review)*
+> - Do later: Focus next on fast high-ROI tasks (Day 10 Trustpilot/Crunchbase, Day 13 client footer backlinks, or Week 3 site pages).
 
 ---
 
