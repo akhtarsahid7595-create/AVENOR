@@ -178,14 +178,16 @@
 ---
 
 ## Day 9 — European Agency Directories: Sortlist & TechBehemoths
-**Status:** `TODO` | **Date Completed:** `____-__-__`
-- [ ] Create 100% completed profile on **Sortlist** (`https://www.sortlist.com/`) — huge organic authority across UK, France, Germany, Netherlands, Belgium, and Spain.
-- [ ] Create 100% completed profile on **TechBehemoths** (`https://techbehemoths.com/`) — strong European agency rankings on Google.
-- [ ] Create profile on **DesignRush** (`https://www.designrush.com/`) with full description, services, and `https://avenor.site/` link.
+**Status:** `IN PROGRESS` (Audit & fast submission kit ready; signup & `@avenor.site` email verification remaining) | **Date Completed:** `2026-12-28 (partial)`
+- [x] Audit directory competition: `Sortlist` currently lists `Avenor Studio` and `Avenor Research` (zero listings for `avenor.site`); `TechBehemoths` & `DesignRush` have zero listings for `avenor.site`.
+- [ ] **Priority 1 — TechBehemoths** (`https://techbehemoths.com/register`): Free EU-strong directory; verify with `hello@avenor.site` to unlock the Free Blue Badge + website link (skip paid CORE/PRO tiers).
+- [ ] **Priority 2 — Sortlist** (`https://www.sortlist.com/`): Free provider profile targeting UK, Ireland, Germany, Netherlands, France & Spain (skip paid Sortlist+ lead plan).
+- [ ] **Optional — DesignRush** (`https://www.designrush.com/`): Free baseline listing only if time permits.
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Sortlist / TechBehemoths / DesignRush URLs:
-> - Do later:
+> - Audit findings: `Avenor Studio` & `Avenor Research` already appear on Sortlist; claiming TechBehemoths + Sortlist for `Avenor (avenor.site)` directly builds European brand authority.
+> - Sortlist / TechBehemoths / DesignRush URLs: *(paste live URLs once approved)*
+> - Do later: Complete TechBehemoths + Sortlist free profiles using `hello@avenor.site` and paste URLs here for `sameAs` schema.
 
 ---
 
