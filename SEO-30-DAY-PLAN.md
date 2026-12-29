@@ -178,16 +178,17 @@
 ---
 
 ## Day 9 — European Agency Directories: Sortlist & TechBehemoths
-**Status:** `IN PROGRESS` (Audit & fast submission kit ready; signup & `@avenor.site` email verification remaining) | **Date Completed:** `2026-12-28 (partial)`
+**Status:** `IN PROGRESS` (TechBehemoths 5-step submission complete & under <24h review; Sortlist optional/next) | **Date Completed:** `2026-12-29`
 - [x] Audit directory competition: `Sortlist` currently lists `Avenor Studio` and `Avenor Research` (zero listings for `avenor.site`); `TechBehemoths` & `DesignRush` have zero listings for `avenor.site`.
-- [ ] **Priority 1 — TechBehemoths** (`https://techbehemoths.com/register`): Free EU-strong directory; verify with `hello@avenor.site` to unlock the Free Blue Badge + website link (skip paid CORE/PRO tiers).
+- [x] **Priority 1 — TechBehemoths** (`https://techbehemoths.com/`): Completed all 5 steps (Company Profile, Location, Service Lines, Focus Areas, Portfolio + Company at a Glance) — *submitted for <24h verification!*
 - [ ] **Priority 2 — Sortlist** (`https://www.sortlist.com/`): Free provider profile targeting UK, Ireland, Germany, Netherlands, France & Spain (skip paid Sortlist+ lead plan).
 - [ ] **Optional — DesignRush** (`https://www.designrush.com/`): Free baseline listing only if time permits.
 
 **Daily Notes (What I did / Issues / Future To-Dos):**
-> - Audit findings: `Avenor Studio` & `Avenor Research` already appear on Sortlist; claiming TechBehemoths + Sortlist for `Avenor (avenor.site)` directly builds European brand authority.
-> - Sortlist / TechBehemoths / DesignRush URLs: *(paste live URLs once approved)*
-> - Do later: Complete TechBehemoths + Sortlist free profiles using `hello@avenor.site` and paste URLs here for `sameAs` schema.
+> - Audit findings: `Avenor Studio` & `Avenor Research` already appear on Sortlist; TechBehemoths submitted with 100% unique ~1,720-char description + all 5 steps complete (verification <24h).
+> - TechBehemoths URL: *(paste public URL once <24h review approves)*
+> - Sortlist / DesignRush URLs: *(optional / next)*
+> - Do later: Paste the approved TechBehemoths profile URL here within 24h so we can add it to your `sameAs` schema!
 
 ---
 
